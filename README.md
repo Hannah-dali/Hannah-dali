@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C084FC&background=0B0716&center=true&vCenter=true&width=900&height=90&lines=%3E+hello_world()%3B;Analista+en+Sistemas+%C2%B7+UX%2FUI+%C2%B7+Frontend" alt="Terminal" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/UX%2FUI-7C3AED?style=for-the-badge" alt="UX/UI" />
   <img src="https://img.shields.io/badge/Frontend-F472B6?style=for-the-badge" alt="Frontend" />
   <img src="https://img.shields.io/badge/Figma-A78BFA?style=for-the-badge" alt="Figma" />
@@ -30,6 +26,18 @@ Soy analista universitaria en sistemas, especializada en **diseño UX/UI** y **d
 | Proyecto | Descripción | Tecnologías | Enlace |
 |---|---|---|---|
 | Nombre | Descripción breve | Tecnologías | [Ver](#) |
+
+## Repositorios destacados
+
+<p align="center">
+  <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Hannah-dali&repo=Eteria-Pagina-web&description_lines_count=2&bg_color=0B0716&title_color=F472B6&text_color=E9D5FF&icon_color=C084FC&border_color=7C3AED&hide_border=false" alt="Eteria-Pagina-web" />
+  <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Hannah-dali&repo=Actividad-JS&description_lines_count=2&bg_color=0B0716&title_color=F472B6&text_color=E9D5FF&icon_color=C084FC&border_color=7C3AED&hide_border=false" alt="Actividad-JS" />
+</p>
+
+<p align="center">
+  <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Hannah-dali&repo=ta-te-ti&description_lines_count=2&bg_color=0B0716&title_color=F472B6&text_color=E9D5FF&icon_color=C084FC&border_color=7C3AED&hide_border=false" alt="ta-te-ti" />
+  <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Hannah-dali&repo=Actividad-9&description_lines_count=2&bg_color=0B0716&title_color=F472B6&text_color=E9D5FF&icon_color=C084FC&border_color=7C3AED&hide_border=false" alt="Actividad-9" />
+</p>
 
 ## Tecnologías
 
@@ -62,10 +70,6 @@ Además: paquete Office avanzado (Word, Excel, OneDrive) e inglés IT.
 </p>
 
 <p align="center">
-  <img alt="Gráfica de contribuciones" src="https://github-readme-activity-graph.vercel.app/graph?username=Hannah-dali&bg_color=0B0716&color=E9D5FF&line=F472B6&point=C084FC&area=true&area_color=7C3AED&hide_border=true" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hannah-dali/Hannah-dali/main/dist/github-contribution-grid-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hannah-dali/Hannah-dali/main/dist/github-contribution-grid-snake.svg">
@@ -92,4 +96,8 @@ Además: paquete Office avanzado (Word, Excel, OneDrive) e inglés IT.
   <a href="https://github.com/Hannah-dali">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:F472B6&height=100&section=footer" alt="Footer" />
 </p>
