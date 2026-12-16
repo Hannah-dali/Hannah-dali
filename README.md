@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=C084FC&center=true&vCenter=true&width=900&height=60&lines=UX%2FUI+Designer+%C2%B7+Frontend+Developer+%C2%B7+Systems+Analyst" alt="Frase" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/UX%2FUI-7C3AED?style=for-the-badge" alt="UX/UI" />
   <img src="https://img.shields.io/badge/Frontend-F472B6?style=for-the-badge" alt="Frontend" />
   <img src="https://img.shields.io/badge/Figma-A78BFA?style=for-the-badge" alt="Figma" />
@@ -11,23 +15,29 @@
 
 ## Sobre mí
 
-Soy analista universitaria en sistemas, especializada en **diseño UX/UI** y **desarrollo web frontend**. Vengo de la cosmetología, y eso me dejó una obsesión por los detalles y por cómo se siente lo que se usa. Combino la lógica de la ingeniería con una mirada estética, y me enfoco en interfaces responsivas, usables y con identidad.
+Soy Analista Universitaria en Sistemas y estudiante de Ingeniería en Sistemas de Información en la Universidad de la Cuenca del Plata.
+
+Me especializo en diseño UX/UI y desarrollo web frontend, integrando el pensamiento analítico de la ingeniería con el diseño visual y la experiencia de usuario. Me interesa comprender las necesidades de las personas y transformarlas en soluciones digitales funcionales, intuitivas y visualmente coherentes.
+
+Trabajo en el diseño y desarrollo de interfaces responsivas, prototipos interactivos y aplicaciones web, buscando equilibrar usabilidad, estética y calidad técnica. Disfruto especialmente del proceso de convertir ideas en productos digitales, desde su conceptualización hasta su implementación.
 
 ## Actualmente
 
-- Cursando el 5° año de Ingeniería en Sistemas de Información (UCP)
-- Profundizando en diseño de interfaces con Figma y en desarrollo frontend
-- Explorando Python para ciencia de datos
+- Cursando el 5.º año de Ingeniería en Sistemas de Información (UCP).
+- Profundizando en diseño de interfaces, prototipado y experiencia de usuario con Figma.
+- Desarrollando proyectos web con HTML, CSS, JavaScript y tecnologías backend.
+- Ampliando conocimientos en Python y análisis de datos.
 
-## Proyectos
+## Proyectos destacados
 
-<!-- Cargá tus proyectos en las filas de abajo. Para agregar más, copiá una fila. -->
+| Proyecto | Descripción | Tecnologías |
+|---|---|---|
+| **Éteria – Galería de Arte Digital** | Plataforma web interactiva que integra una galería de obras, navegación visual y un panel de administración para gestionar contenidos dinámicamente. | HTML, CSS, JavaScript, PHP, MySQL |
+| **Ta-Te-Ti** | Desarrollo de un juego interactivo que implementa la lógica del clásico tres en línea mediante tecnologías web. | HTML, CSS, JavaScript |
+| **Actividades JavaScript** | Colección de ejercicios y desarrollos prácticos orientados a la lógica de programación y la manipulación de elementos web. | JavaScript |
+| **Actividades de Desarrollo Web** | Repositorio de prácticas académicas enfocadas en la construcción y estructuración de interfaces web. | HTML, CSS |
 
-| Proyecto | Descripción | Tecnologías | Enlace |
-|---|---|---|---|
-| Nombre | Descripción breve | Tecnologías | [Ver](#) |
-
-## Repositorios destacados
+## Repositorios
 
 <p align="center">
   <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Hannah-dali&repo=Eteria-Pagina-web&description_lines_count=2&bg_color=0B0716&title_color=F472B6&text_color=E9D5FF&icon_color=C084FC&border_color=7C3AED&hide_border=false" alt="Eteria-Pagina-web" />
@@ -39,7 +49,7 @@ Soy analista universitaria en sistemas, especializada en **diseño UX/UI** y **d
   <img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=Hannah-dali&repo=Actividad-9&description_lines_count=2&bg_color=0B0716&title_color=F472B6&text_color=E9D5FF&icon_color=C084FC&border_color=7C3AED&hide_border=false" alt="Actividad-9" />
 </p>
 
-## Tecnologías
+## Tecnologías y herramientas
 
 <p align="left">
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
@@ -56,13 +66,15 @@ Soy analista universitaria en sistemas, especializada en **diseño UX/UI** y **d
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-Además: paquete Office avanzado (Word, Excel, OneDrive) e inglés IT.
+**Diseño UX/UI:** wireframing y prototipado, arquitectura de información, diseño centrado en el usuario.
+**Bases de datos:** PL/pgSQL.
+**Ofimática:** Microsoft Office avanzado (Word, Excel) y OneDrive.
 
 ## Actividad en GitHub
 
 <p align="center">
-  <img height="160" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Hannah-dali&show_icons=true&title_color=F472B6&icon_color=C084FC&text_color=E9D5FF&bg_color=0B0716&border_color=7C3AED&hide_border=false" />
-  <img height="160" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hannah-dali&layout=compact&title_color=F472B6&text_color=E9D5FF&bg_color=0B0716&border_color=7C3AED&hide_border=false" />
+  <img height="160" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Hannah-dali&show_icons=true&title_color=F472B6&icon_color=C084FC&text_color=E9D5FF&bg_color=0B0716&border_color=7C3AED&hide_border=true&count_private=true" />
+  <img height="160" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hannah-dali&layout=compact&title_color=F472B6&text_color=E9D5FF&bg_color=0B0716&border_color=7C3AED&hide_border=true" />
 </p>
 
 <p align="center">
@@ -71,32 +83,37 @@ Además: paquete Office avanzado (Word, Excel, OneDrive) e inglés IT.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hannah-dali/Hannah-dali/main/dist/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hannah-dali/Hannah-dali/main/dist/github-contribution-grid-snake.svg">
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/Hannah-dali/Hannah-dali/main/dist/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hannah-dali/Hannah-dali/master/dist/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hannah-dali/Hannah-dali/master/dist/github-contribution-grid-snake.svg">
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/Hannah-dali/Hannah-dali/master/dist/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 
-## Formación
+## Formación académica
 
-- **Ingeniería en Sistemas de Información**, Universidad de la Cuenca del Plata. 4° año aprobado, cursando 5°.
-- Analista Universitaria en Sistemas (título intermedio).
-- Diseño UX/UI y Figma 2026, Udemy.
-- Python para Ciencia de Datos e IA, Silicon Misiones.
+**Ingeniería en Sistemas de Información**
+Universidad de la Cuenca del Plata · 2023 – Actualidad · 4.º año aprobado, cursando 5.º año.
+
+**Analista Universitaria en Sistemas**
+Título intermedio obtenido.
+
+## Formación complementaria
+
+- Diseño UX/UI y Figma, Udemy (2026).
+- Python para Ciencia de Datos e Inteligencia Artificial, Silicon Misiones.
+- Introducción a la Programación, Silicon Misiones.
+- Inglés IT, Silicon Misiones.
+- Community Manager, Silicon Misiones.
 
 ## Contacto
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/hannah-bojanovich-153855228/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:bojanovichhannah@gmail.com">
-    <img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/Hannah-dali">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+- **Email:** bojanovichhannah@gmail.com
+- **GitHub:** [Hannah-dali](https://github.com/Hannah-dali)
+- **LinkedIn:** [Hannah Bojanovich](https://www.linkedin.com/in/hannah-bojanovich-153855228/)
+
+---
+
+<p align="center"><i>Transformando ideas en experiencias digitales funcionales, intuitivas y con identidad.</i></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:F472B6&height=100&section=footer" alt="Footer" />
